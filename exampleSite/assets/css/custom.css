@@ -46,3 +46,13 @@ body > header {
 .pswp__counter {
   text-shadow: none;
 }
+
+/* Lightbox captions: dark text so they're readable on the white background */
+.pswp__dynamic-caption,
+.pswp__dynamic-caption a {
+  color: var(--text-1-light);
+}
+
+.pswp__dynamic-caption--mobile {
+  background: rgba(255, 255, 255, 0.85);
+}
